@@ -1,0 +1,30 @@
+{
+  "subjectName": "Artificial Intelligence",
+  "subjectCode": "AI-DEMO",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S5",
+  "description": "Introduction to artificial intelligence, intelligent agents, search algorithms and machine learning.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Artificial Intelligence"
+    },
+    {
+      "id": "module-02",
+      "name": "Intelligent Agents and Problem Solving"
+    },
+    {
+      "id": "module-03",
+      "name": "Search Algorithms"
+    },
+    {
+      "id": "module-04",
+      "name": "Knowledge Representation and Reasoning"
+    },
+    {
+      "id": "module-05",
+      "name": "Introduction to Machine Learning"
+    }
+  ]
+}

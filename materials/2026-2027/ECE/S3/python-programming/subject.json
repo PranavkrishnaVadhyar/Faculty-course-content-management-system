@@ -1,0 +1,30 @@
+{
+  "subjectName": "Python Programming",
+  "subjectCode": "PYTHON-DEMO",
+  "academicYear": "2026-2027",
+  "branch": "ECE",
+  "semester": "S3",
+  "description": "Python basics, control flow, data structures, object-oriented programming and file handling.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Python Fundamentals"
+    },
+    {
+      "id": "module-02",
+      "name": "Control Structures and Functions"
+    },
+    {
+      "id": "module-03",
+      "name": "Data Structures in Python"
+    },
+    {
+      "id": "module-04",
+      "name": "Object-Oriented Programming"
+    },
+    {
+      "id": "module-05",
+      "name": "File Handling and Exception Handling"
+    }
+  ]
+}

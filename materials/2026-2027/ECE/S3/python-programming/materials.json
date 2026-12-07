@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "title": "Syllabus Outline",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/syllabus.md",
+      "description": "Demonstration module outline for this subject."
+    },
+    {
+      "title": "Python Fundamentals",
+      "category": "modules",
+      "type": "Sample Program",
+      "file": "modules/module-01/python_fundamentals.py",
+      "description": "Variables, types, input, conditionals and loops in one short program.",
+      "module": "module-01"
+    },
+    {
+      "title": "Temperature Converter",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/temperature_converter.py",
+      "description": "A small function-based program converting Celsius to Fahrenheit."
+    },
+    {
+      "title": "Assignment 01",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions for Python Programming (demonstration)."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s5-ai",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Artificial Intelligence",
+      "subjectCode": "AI-DEMO",
+      "path": "materials/2026-2027/CSE/S5/artificial-intelligence/"
+    },
+    {
+      "id": "2026-2027-cse-s5-dbms",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DBMS-DEMO",
+      "path": "materials/2026-2027/CSE/S5/database-management-systems/"
+    },
+    {
+      "id": "2026-2027-cse-s7-genai",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S7",
+      "subjectName": "Generative AI",
+      "subjectCode": "GENAI-DEMO",
+      "path": "materials/2026-2027/CSE/S7/generative-ai/"
+    },
+    {
+      "id": "2026-2027-ece-s3-python",
+      "academicYear": "2026-2027",
+      "branch": "ECE",
+      "semester": "S3",
+      "subjectName": "Python Programming",
+      "subjectCode": "PYTHON-DEMO",
+      "path": "materials/2026-2027/ECE/S3/python-programming/"
+    },
+    {
+      "id": "2025-2026-cse-s6-se",
+      "academicYear": "2025-2026",
+      "branch": "CSE",
+      "semester": "S6",
+      "subjectName": "Software Engineering",
+      "subjectCode": "SE-DEMO",
+      "path": "materials/2025-2026/CSE/S6/software-engineering/"
+    }
+  ]
+}

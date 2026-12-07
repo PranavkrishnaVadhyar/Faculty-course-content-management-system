@@ -1,0 +1,26 @@
+{
+  "materials": [
+    {
+      "title": "Syllabus Outline",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/syllabus.md",
+      "description": "Demonstration module outline for this subject."
+    },
+    {
+      "title": "Introduction to Artificial Intelligence",
+      "category": "modules",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/introduction.md",
+      "description": "Introduction to the fundamental concepts of AI.",
+      "module": "module-01"
+    },
+    {
+      "title": "Assignment 01",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions for Artificial Intelligence (demonstration)."
+    }
+  ]
+}

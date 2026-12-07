@@ -1,0 +1,26 @@
+{
+  "materials": [
+    {
+      "title": "Syllabus Outline",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/syllabus.md",
+      "description": "Demonstration module outline for this subject."
+    },
+    {
+      "title": "SQL Fundamentals",
+      "category": "modules",
+      "type": "Sample Program",
+      "file": "modules/module-03/sql-fundamentals.sql",
+      "description": "Create, insert, select, join and aggregate examples.",
+      "module": "module-03"
+    },
+    {
+      "title": "Assignment 01",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions for Database Management Systems (demonstration)."
+    }
+  ]
+}

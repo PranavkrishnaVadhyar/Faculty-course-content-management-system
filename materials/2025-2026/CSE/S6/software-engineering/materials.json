@@ -1,0 +1,26 @@
+{
+  "materials": [
+    {
+      "title": "Syllabus Outline",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/syllabus.md",
+      "description": "Demonstration module outline for this subject."
+    },
+    {
+      "title": "Software Development Life Cycle",
+      "category": "modules",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/software-development-life-cycle.md",
+      "description": "Phases of the SDLC and common process models.",
+      "module": "module-01"
+    },
+    {
+      "title": "Assignment 01",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions for Software Engineering (demonstration)."
+    }
+  ]
+}

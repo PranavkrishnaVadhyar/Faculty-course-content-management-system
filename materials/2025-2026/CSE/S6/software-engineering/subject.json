@@ -1,0 +1,30 @@
+{
+  "subjectName": "Software Engineering",
+  "subjectCode": "SE-DEMO",
+  "academicYear": "2025-2026",
+  "branch": "CSE",
+  "semester": "S6",
+  "description": "Software processes, requirements, design, version control and testing practices.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Software Development Life Cycle"
+    },
+    {
+      "id": "module-02",
+      "name": "Requirements Engineering"
+    },
+    {
+      "id": "module-03",
+      "name": "Software Design and Architecture"
+    },
+    {
+      "id": "module-04",
+      "name": "Version Control and Collaboration"
+    },
+    {
+      "id": "module-05",
+      "name": "Testing and Software Deployment"
+    }
+  ]
+}

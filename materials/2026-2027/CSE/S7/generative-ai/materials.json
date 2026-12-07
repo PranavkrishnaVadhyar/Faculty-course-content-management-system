@@ -1,0 +1,26 @@
+{
+  "materials": [
+    {
+      "title": "Syllabus Outline",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/syllabus.md",
+      "description": "Demonstration module outline for this subject."
+    },
+    {
+      "title": "Introduction to Large Language Models",
+      "category": "modules",
+      "type": "Lecture Notes",
+      "file": "modules/module-02/introduction-to-llms.md",
+      "description": "Overview of LLMs, tokens, transformers and common limitations.",
+      "module": "module-02"
+    },
+    {
+      "title": "Assignment 01",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions for Generative AI (demonstration)."
+    }
+  ]
+}

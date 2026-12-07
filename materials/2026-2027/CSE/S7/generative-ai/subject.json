@@ -1,0 +1,30 @@
+{
+  "subjectName": "Generative AI",
+  "subjectCode": "GENAI-DEMO",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S7",
+  "description": "Foundations of generative AI, large language models, prompt engineering, retrieval-augmented generation and AI agents.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Generative AI"
+    },
+    {
+      "id": "module-02",
+      "name": "Large Language Models and Transformers"
+    },
+    {
+      "id": "module-03",
+      "name": "Prompt Engineering"
+    },
+    {
+      "id": "module-04",
+      "name": "Embeddings, Vector Databases and RAG"
+    },
+    {
+      "id": "module-05",
+      "name": "AI Agents and Tool Calling"
+    }
+  ]
+}
